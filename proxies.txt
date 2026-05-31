@@ -1,0 +1,9 @@
+# Ajoute ici tes 10 proxies, un par ligne.
+# Formats acceptes:
+# http://ip:port
+# http://user:pass@ip:port
+# socks5://ip:port
+# socks5://user:pass@ip:port
+#
+# Exemple:
+# http://127.0.0.1:8080
