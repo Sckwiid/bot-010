@@ -1,0 +1,9 @@
+# Un proxy par ligne. Les lignes vides et commentaires sont ignores.
+# http://ip:port
+# http://user:pass@ip:port
+# socks5://ip:port
+# socks5://user:pass@ip:port
+#
+# Exemples locaux fictifs:
+# http://127.0.0.1:8080
+# socks5://127.0.0.1:1080

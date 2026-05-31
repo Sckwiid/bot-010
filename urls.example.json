@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Example",
+    "url": "https://example.com",
+    "enabled": true
+  },
+  {
+    "name": "IANA",
+    "url": "https://www.iana.org",
+    "enabled": true
+  }
+]
